@@ -3,7 +3,7 @@
 ## Summary
 This module is intended to analyse attenuation corrected static PET scan of the Siemens Ge68 phantom (or similar) performed on a PET/CT. 
 
-Analysis include calculation of activity in phantom during acquisition, estimation of average deviation from measured activity and average uniformity in the measured uptake. Average and uniformity measures are given for three automatically selected axial slices in phantom, and further specified for each quadrant of each slice. Uniformity is determined using sd/mean over the slices or within slice (over each quadrant). 
+Analysis include calculation of activity in phantom during acquisition, estimation of average deviation from measured activity and uniformity of the measured uptake. Average and uniformity measures are given for three automatically selected axial slices in phantom, and further specified for each quadrant of each slice. Uniformity is determined using sd/mean over the slices or within slice (over each quadrant). 
 
 This module may be used on other Ge68 phantom lengths and diameters as the Siemens Ge68.
 
