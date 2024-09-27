@@ -5,7 +5,7 @@ This module is intended to analyse attenuation corrected static PET scan of the 
 
 Analysis include calculation of activity in phantom during acquisition, estimation of average deviation from measured activity and uniformity in the measured uptake. Average and uniformity measures are given for three automatically selected axial slices in phantom, and further specified for each quadrant of each slice. Uniformity is determined using sd/mean over the slices or within slice (over each quadrant). 
 
-This module may be used on other Ge68 phantom lengths but with a similar diameter (19 cm) as the Siemens Ge68.
+This module may be used on other Ge68 phantom lengths and diameters as the Siemens Ge68.
 
 ## Status
 Testing of release candidates.
@@ -39,15 +39,11 @@ none
 ### input data
 The analysis module expects a dicom_series.
 
-### config
-Several config.json files for analysis are provided.
-
-The config describes 3 different actions for the module:
-
-* **acqdatetime** Extracts the correct data/time for the analysed dicom file. Does not take any parameters.
-* **phantomActivity** ...
-* **dataVerification** ...
-* **petQC_analysis** ...
+### config 
+## consists of
+* DATAVERIFICATION: items for checking DICOM tags
+* PETQC_ANALYSIS: items for diameter and threshold_value (to distinghuish phantom from background counts) 
+* PHANTOMACTIVIY: items for activity, date, calibration factor, halflive, phantom volume
 
 ### meta
 
